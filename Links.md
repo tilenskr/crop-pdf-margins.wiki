@@ -16,3 +16,7 @@ All detected variants are normalized and converted into standard `GOTO` links to
 <h3>Example 3 - Head First Software Architecture - A Learner's Guide to Architectural Thinking</h3>
 <h4>Index</h4>
 <img width="328" height="157" alt="Screenshot 2026-02-16 at 23 23 46" src="https://github.com/user-attachments/assets/7ed74dad-f670-4015-96fd-c0484ef87e1f" />
+
+<h3>Example 4 - Designing Data-Intensive Applications The Big Ideas Behind Reliable, Scalable, and Maintainable Systems</h3>
+<h4>Bookmarks</h4>
+<img width="379" height="204" alt="Screenshot 2026-02-18 at 23 18 53" src="https://github.com/user-attachments/assets/d60efb44-9e16-4e51-831d-a4c098666b53" />
